@@ -1,0 +1,17 @@
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Core\obj\Debug\net10.0\LotteryApp.Core.csproj.AssemblyReference.cache
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Core\obj\Debug\net10.0\LotteryApp.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Core\obj\Debug\net10.0\LotteryApp.Core.AssemblyInfoInputs.cache
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Core\obj\Debug\net10.0\LotteryApp.Core.AssemblyInfo.cs
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Core\obj\Debug\net10.0\LotteryApp.Core.csproj.CoreCompileInputs.cache
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Core\bin\Debug\net10.0\LotteryApp.Core.deps.json
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Core\bin\Debug\net10.0\LotteryApp.Core.dll
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Core\bin\Debug\net10.0\LotteryApp.Core.pdb
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Core\bin\Debug\net10.0\LotteryApp.DataAccess.dll
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Core\bin\Debug\net10.0\LotteryApp.Models.dll
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Core\bin\Debug\net10.0\LotteryApp.DataAccess.pdb
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Core\bin\Debug\net10.0\LotteryApp.Models.pdb
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Core\obj\Debug\net10.0\LotteryA.48833889.Up2Date
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Core\obj\Debug\net10.0\LotteryApp.Core.dll
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Core\obj\Debug\net10.0\refint\LotteryApp.Core.dll
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Core\obj\Debug\net10.0\LotteryApp.Core.pdb
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Core\obj\Debug\net10.0\ref\LotteryApp.Core.dll

@@ -1,0 +1,11 @@
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Models\bin\Debug\net10.0\LotteryApp.Models.deps.json
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Models\bin\Debug\net10.0\LotteryApp.Models.dll
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Models\bin\Debug\net10.0\LotteryApp.Models.pdb
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Models\obj\Debug\net10.0\LotteryApp.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Models\obj\Debug\net10.0\LotteryApp.Models.AssemblyInfoInputs.cache
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Models\obj\Debug\net10.0\LotteryApp.Models.AssemblyInfo.cs
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Models\obj\Debug\net10.0\LotteryApp.Models.csproj.CoreCompileInputs.cache
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Models\obj\Debug\net10.0\LotteryApp.Models.dll
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Models\obj\Debug\net10.0\refint\LotteryApp.Models.dll
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Models\obj\Debug\net10.0\LotteryApp.Models.pdb
+C:\Users\alexs\source\repos\LotteryApp\LotteryApp.Models\obj\Debug\net10.0\ref\LotteryApp.Models.dll

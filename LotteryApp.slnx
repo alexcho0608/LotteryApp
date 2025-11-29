@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="LotteryApp.Core/LotteryApp.Core.csproj" />
+  <Project Path="LotteryApp.DataAccess/LotteryApp.DataAccess.csproj" />
+  <Project Path="LotteryApp.Models/LotteryApp.Models.csproj" />
+  <Project Path="LotteryApp.UnitTests/LotteryApp.UnitTests.csproj" />
+  <Project Path="LotteryApp/LotteryApp.csproj" />
+</Solution>

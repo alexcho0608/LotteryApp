@@ -1,0 +1,15 @@
+{
+  "MaxNumberOfCPUPlayers" : 14,
+  "MinNumberOfCPUPlayers" : 9,
+  "MinNumberOfTickets" : 1,
+  "MaxNumberOfTickets" : 10,
+  "AvailableMoneyInDollars" : 10,
+  "PricePerTicketInDollars" : 1,
+  "Prizes":
+  [
+	{"PrizeName" : "Grand Prize", "PrizeSharePortion" : 0.5},
+	{"PrizeName" : "Second Tier", "PrizeSharePortion" : 0.3, "WinnersPortion" : 0.1},
+	{"PrizeName" : "Third Tier", "PrizeSharePortion" : 0.1, "WinnersPortion" : 0.2},
+	{"PrizeName" : "House","PrizeSharePortion" : 0.1, "HouseWinnings" : true}
+  ]
+}
